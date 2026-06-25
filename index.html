@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Голова в порядке — подкаст о психологии и осознанной жизни</title>
+  <meta name="description" content="Подкаст Дарьи Крыловой о психологии, ментальном здоровье и осознанной жизни. 84 эпизода, 15 000+ слушателей. Слушай на Яндекс Музыке, Spotify и Apple Podcasts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <span class="logo__icon">🎙</span>
+      <span class="logo__name">Голова<span class="logo__suffix"> в порядке</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#about">О подкасте</a>
+      <a href="#episodes">Эпизоды</a>
+      <a href="#host">Ведущая</a>
+      <a href="#guests">Гости</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contact">Написать</a>
+    </nav>
+    <a href="#listen" class="btn btn--sm header__cta"><span>Слушать</span></a>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__badge">🎧 Новый эпизод — каждый вторник</div>
+      <h1 class="hero__title">Подкаст о психологии,<br>которую понимаешь</h1>
+      <p class="hero__sub">Разбираемся в тревоге, выгорании, отношениях и самооценке — честно, без жаргона и без лишнего пафоса. Ведущая — психолог Дарья Крылова.</p>
+      <div class="hero__actions">
+        <a href="#listen" class="btn btn--primary">Слушать подкаст</a>
+        <a href="#episodes" class="btn btn--outline">Все эпизоды</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num" data-target="84">0</span>
+          <span class="stat__label">эпизодов</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-target="15">0</span><span class="stat__plus">000+</span>
+          <span class="stat__label">слушателей</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-target="3">0</span>
+          <span class="stat__label">сезона</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-target="48">0</span>
+          <span class="stat__label">гостей</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__card">
+      <div class="podcast-cover">
+        <div class="cover__art">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="100" cy="100" r="100" fill="#f3f0ff"/>
+            <circle cx="100" cy="100" r="72" fill="#ede9fe"/>
+            <circle cx="100" cy="100" r="44" fill="#7c3aed"/>
+            <rect x="88" y="64" width="24" height="40" rx="12" fill="white"/>
+            <path d="M76 96c0 13.255 10.745 24 24 24s24-10.745 24-24" stroke="white" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <line x1="100" y1="120" x2="100" y2="136" stroke="white" stroke-width="4" stroke-linecap="round"/>
+            <line x1="84" y1="136" x2="116" y2="136" stroke="white" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="cover__latest">
+          <span class="cover__label">Последний эпизод</span>
+          <p class="cover__title">Как перестать бояться будущего</p>
+          <div class="cover__meta">
+            <span>Эп. 84</span>
+            <span>•</span>
+            <span>1:08:22</span>
+          </div>
+          <div class="cover__wave">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- О ПОДКАСТЕ -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag">О подкасте</span>
+      <h2>Зачем слушать «Голову в порядке»</h2>
+      <p>Не нотации, не лекции — живые разговоры о том, что происходит внутри нас</p>
+    </div>
+    <div class="principles">
+      <div class="principle">
+        <div class="principle__icon">🧠</div>
+        <h3>Доказательная психология</h3>
+        <p>Только то, что подтверждено исследованиями и работает на практике. Никакой эзотерики и «токсичного позитива».</p>
+      </div>
+      <div class="principle">
+        <div class="principle__icon">💬</div>
+        <h3>Живые диалоги</h3>
+        <p>Каждый выпуск — разговор с реальным экспертом или история слушателя. Без заготовленных скриптов.</p>
+      </div>
+      <div class="principle">
+        <div class="principle__icon">🔓</div>
+        <h3>Бесплатно и навсегда</h3>
+        <p>Подкаст был и остаётся бесплатным. Все 84 эпизода доступны на всех платформах без регистрации.</p>
+      </div>
+      <div class="principle">
+        <div class="principle__icon">⏱</div>
+        <h3>Удобный формат</h3>
+        <p>40–80 минут, которые удобно слушать в дороге, на прогулке или во время бытовых дел.</p>
+      </div>
+      <div class="principle">
+        <div class="principle__icon">🎯</div>
+        <h3>Практические выводы</h3>
+        <p>Каждый эпизод заканчивается конкретными советами, которые можно применить сегодня.</p>
+      </div>
+      <div class="principle">
+        <div class="principle__icon">📩</div>
+        <h3>Открытый микрофон</h3>
+        <p>Слушатели присылают вопросы — лучшие разбираем прямо в эпизодах. Ваш вопрос может попасть в выпуск.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ЭПИЗОДЫ -->
+<section class="episodes section" id="episodes">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag">Последние выпуски</span>
+      <h2>Слушайте прямо сейчас</h2>
+      <p>Свежие эпизоды — каждый вторник в 09:00</p>
+    </div>
+    <div class="episodes__grid">
+
+      <div class="episode-card">
+        <div class="ep__num">Эп. 84</div>
+        <h3 class="ep__title">Как перестать бояться будущего</h3>
+        <p class="ep__desc">Разбираем тревогу о завтра: почему мозг строит катастрофы и как вернуть себя в настоящий момент.</p>
+        <div class="ep__footer">
+          <span class="ep__tag">Тревожность</span>
+          <span class="ep__time">1:08:22</span>
+        </div>
+      </div>
+
+      <div class="episode-card">
+        <div class="ep__num">Эп. 83</div>
+        <h3 class="ep__title">Синдром самозванца: я недостаточно хорош?</h3>
+        <p class="ep__desc">Откуда берётся ощущение, что тебя «раскроют» — и как психологи работают с этим феноменом.</p>
+        <div class="ep__footer">
+          <span class="ep__tag">Самооценка</span>
+          <span class="ep__time">1:04:18</span>
+        </div>
+      </div>
+
+      <div class="episode-card ep__hot">
+        <div class="ep__badge">🔥 Хит</div>
+        <div class="ep__num">Эп. 80</div>
+        <h3 class="ep__title">Выгорание: как не сгореть дотла</h3>
+        <p class="ep__desc">Признаки, стадии и выход из выгорания — с практикующим психологом Анной Велиховой.</p>
+        <div class="ep__footer">
+          <span class="ep__tag">Выгорание</span>
+          <span class="ep__time">49:55</span>
+        </div>
+      </div>
+
+      <div class="episode-card">
+        <div class="ep__num">Эп. 78</div>
+        <h3 class="ep__title">Деньги и психология: почему мы тратим и копим</h3>
+        <p class="ep__desc">Финансовые паттерны из детства, денежные сценарии и как их переписать во взрослом возрасте.</p>
+        <div class="ep__footer">
+          <span class="ep__tag">Финансы</span>
+          <span class="ep__time">1:21:07</span>
+        </div>
+      </div>
+
+      <div class="episode-card">
+        <div class="ep__num">Эп. 75</div>
+        <h3 class="ep__title">Принятие себя — путь длиною в жизнь</h3>
+        <p class="ep__desc">Что значит принимать себя, и чем это отличается от отказа меняться. Разговор с Алексеем Ивановым.</p>
+        <div class="ep__footer">
+          <span class="ep__tag">Самопринятие</span>
+          <span class="ep__time">1:15:43</span>
+        </div>
+      </div>
+
+      <div class="episode-card">
+        <div class="ep__num">Эп. 71</div>
+        <h3 class="ep__title">Отношения с родителями во взрослом возрасте</h3>
+        <p class="ep__desc">Обиды, ожидания, границы и сепарация — о том, как выстроить здоровую связь с мамой и папой.</p>
+        <div class="ep__footer">
+          <span class="ep__tag">Семья</span>
+          <span class="ep__time">58:22</span>
+        </div>
+      </div>
+
+    </div>
+    <div class="episodes__more">
+      <a href="#listen" class="btn btn--outline">Все 84 эпизода →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ВЕДУЩАЯ -->
+<section class="host section" id="host">
+  <div class="container host__inner">
+    <div class="host__photo">
+      <div class="host__avatar">
+        <svg viewBox="0 0 240 280" xmlns="http://www.w3.org/2000/svg">
+          <rect width="240" height="280" rx="24" fill="#ede9fe"/>
+          <circle cx="120" cy="100" r="52" fill="#c4b5fd"/>
+          <rect x="40" y="168" width="160" height="112" rx="20" fill="#a78bfa"/>
+          <circle cx="120" cy="100" r="38" fill="#f5f3ff"/>
+          <circle cx="120" cy="96" r="22" fill="#7c3aed"/>
+          <circle cx="110" cy="92" r="4" fill="white"/>
+        </svg>
+      </div>
+    </div>
+    <div class="host__content">
+      <span class="section__tag">Ведущая</span>
+      <h2>Дарья Крылова</h2>
+      <p class="host__role">Клинический психолог · 8 лет практики · КПТ-терапевт</p>
+      <p class="host__bio">Работаю с тревогой, депрессией, кризисами и самооценкой. Верю, что психология должна быть понятной — без умных терминов и снисхождения. Подкаст начала в 2021 году, потому что хотела говорить о важном не с кушетки, а честно и на равных.</p>
+      <div class="host__facts">
+        <div class="host__fact">
+          <strong>400+</strong>
+          <span>часов терапевтической практики в год</span>
+        </div>
+        <div class="host__fact">
+          <strong>КПТ</strong>
+          <span>когнитивно-поведенческая терапия</span>
+        </div>
+        <div class="host__fact">
+          <strong>МГУ</strong>
+          <span>факультет психологии, 2015</span>
+        </div>
+      </div>
+      <div class="host__socials">
+        <a href="#" class="social-btn">Telegram</a>
+        <a href="#" class="social-btn">VK</a>
+        <a href="#" class="social-btn">Instagram*</a>
+      </div>
+      <p class="host__disclaimer">*Instagram заблокирован на территории РФ</p>
+    </div>
+  </div>
+</section>
+
+<!-- ГОСТИ -->
+<section class="guests section" id="guests">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag">Гости подкаста</span>
+      <h2>С кем мы разговаривали</h2>
+      <p>Психологи, учёные, предприниматели, философы — все, кто умеет говорить о человеке</p>
+    </div>
+    <div class="guests__grid">
+      <div class="guest-card">
+        <div class="guest__ava" style="background:#ddd6fe">М</div>
+        <div>
+          <strong>Михаил Лабковский</strong>
+          <span>Психолог, автор книг</span>
+        </div>
+      </div>
+      <div class="guest-card">
+        <div class="guest__ava" style="background:#fce7f3">Е</div>
+        <div>
+          <strong>Елена Фадеева</strong>
+          <span>Нейробиолог, МГУ</span>
+        </div>
+      </div>
+      <div class="guest-card">
+        <div class="guest__ava" style="background:#dcfce7">А</div>
+        <div>
+          <strong>Алексей Иванов</strong>
+          <span>Гештальт-терапевт</span>
+        </div>
+      </div>
+      <div class="guest-card">
+        <div class="guest__ava" style="background:#fff7ed">О</div>
+        <div>
+          <strong>Ольга Смирнова</strong>
+          <span>Семейный психолог</span>
+        </div>
+      </div>
+      <div class="guest-card">
+        <div class="guest__ava" style="background:#e0f2fe">Р</div>
+        <div>
+          <strong>Роман Каганов</strong>
+          <span>Предприниматель, выгорание</span>
+        </div>
+      </div>
+      <div class="guest-card">
+        <div class="guest__ava" style="background:#fef9c3">А</div>
+        <div>
+          <strong>Анна Велихова</strong>
+          <span>Психолог-коуч</span>
+        </div>
+      </div>
+      <div class="guest-card">
+        <div class="guest__ava" style="background:#fce7f3">С</div>
+        <div>
+          <strong>Сергей Петров</strong>
+          <span>Психиатр, МГМСУ</span>
+        </div>
+      </div>
+      <div class="guest-card">
+        <div class="guest__ava" style="background:#ddd6fe">И</div>
+        <div>
+          <strong>Ирина Бочарова</strong>
+          <span>Автор, «Жить и не тревожиться»</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag">Что говорят слушатели</span>
+      <h2>15 000 человек уже слушают</h2>
+    </div>
+    <div class="reviews__grid">
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Начала слушать во время декрета и поняла, что это именно то, чего мне не хватало. Дарья объясняет так, что хочется переслушивать»</p>
+        <div class="review__author">Мария К., 31 год, Москва</div>
+      </div>
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Выпуск про выгорание слушал три раза. Впервые нашёл слова для того, что со мной происходило. Спасибо за честность»</p>
+        <div class="review__author">Александр Т., 38 лет, Новосибирск</div>
+      </div>
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Подписалась ещё на 1-м сезоне. С тех пор жду каждый вторник как маленький подарок. Формат без воды — именно то»</p>
+        <div class="review__author">Екатерина В., Санкт-Петербург</div>
+      </div>
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Посоветовала маме выпуск про отношения с взрослыми детьми. Она не ожидала, что "какой-то подкаст" может так попасть в точку»</p>
+        <div class="review__author">Юлия Р., 27 лет, Екатеринбург</div>
+      </div>
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Дарья умеет задавать правильные вопросы. Гости раскрываются по-настоящему. Это лучший психологический подкаст на русском»</p>
+        <div class="review__author">Павел М., 44 года, Казань</div>
+      </div>
+      <div class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Слушаю на работе в наушниках. Коллеги уже заинтересовались — что это у меня такое? Распространяю подкаст в коллективе»</p>
+        <div class="review__author">Наталья Д., HR-менеджер</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ГДЕ СЛУШАТЬ -->
+<section class="listen section" id="listen">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__tag">Где слушать</span>
+      <h2>Доступен на всех платформах</h2>
+      <p>Выберите удобный способ — все эпизоды бесплатны</p>
+    </div>
+    <div class="platforms">
+      <a href="#" class="platform-card">
+        <div class="platform__icon platform__icon--ya">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="12" fill="#FFCC00"/>
+            <text x="20" y="26" text-anchor="middle" font-size="14" font-weight="bold" fill="#000">Я</text>
+          </svg>
+        </div>
+        <div>
+          <span class="platform__name">Яндекс Музыка</span>
+          <span class="platform__sub">84 эпизода</span>
+        </div>
+      </a>
+      <a href="#" class="platform-card">
+        <div class="platform__icon platform__icon--sp">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="12" fill="#1DB954"/>
+            <circle cx="20" cy="20" r="10" fill="none" stroke="black" stroke-width="2"/>
+            <circle cx="20" cy="20" r="5" fill="black"/>
+          </svg>
+        </div>
+        <div>
+          <span class="platform__name">Spotify</span>
+          <span class="platform__sub">84 эпизода</span>
+        </div>
+      </a>
+      <a href="#" class="platform-card">
+        <div class="platform__icon platform__icon--ap">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="12" fill="#8B5CF6"/>
+            <circle cx="20" cy="20" r="10" fill="none" stroke="white" stroke-width="2"/>
+            <path d="M17 16l8 4-8 4V16z" fill="white"/>
+          </svg>
+        </div>
+        <div>
+          <span class="platform__name">Apple Podcasts</span>
+          <span class="platform__sub">84 эпизода</span>
+        </div>
+      </a>
+      <a href="#" class="platform-card">
+        <div class="platform__icon platform__icon--vk">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="12" fill="#0077FF"/>
+            <text x="20" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="white">VK</text>
+          </svg>
+        </div>
+        <div>
+          <span class="platform__name">ВКонтакте</span>
+          <span class="platform__sub">84 эпизода</span>
+        </div>
+      </a>
+      <a href="#" class="platform-card">
+        <div class="platform__icon platform__icon--tg">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="12" fill="#2AABEE"/>
+            <path d="M8 20l24-8-4 20-8-6-5 4 1-8 12-9-13 8-7-1z" fill="white"/>
+          </svg>
+        </div>
+        <div>
+          <span class="platform__name">Telegram-канал</span>
+          <span class="platform__sub">Анонсы и бонусы</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section" id="faq">
+  <div class="container faq__inner">
+    <div class="section__header">
+      <span class="section__tag">FAQ</span>
+      <h2>Частые вопросы</h2>
+    </div>
+    <div class="faq__list">
+      <details class="faq__item">
+        <summary>Подкаст бесплатный?</summary>
+        <p>Да, полностью. Все 84 эпизода доступны без регистрации и подписки на любой платформе. Мы не планируем делать платный контент — это принципиальная позиция.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Как часто выходят новые эпизоды?</summary>
+        <p>Каждый вторник в 09:00 по московскому времени. Иногда, если гость особенно интересный, выпускаем бонусный эпизод в четверг.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Можно ли предложить тему или гостя?</summary>
+        <p>Конечно! Напишите нам через форму ниже или в Telegram-канале. Мы читаем все сообщения и часто берём темы от слушателей.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Я не специалист — буду ли я понимать содержание?</summary>
+        <p>Именно на вас и рассчитан подкаст. Мы специально избегаем профессионального жаргона и всегда объясняем термины простыми словами. Слушатели от 16 до 72 лет понимают одинаково хорошо.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Дарья принимает пациентов?</summary>
+        <p>Да, веду индивидуальные сессии онлайн. Запись — через форму обратной связи на этой странице или через Telegram. Из-за нагрузки очередь обычно 2–3 недели.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Есть ли расшифровки эпизодов?</summary>
+        <p>Ключевые тезисы каждого выпуска публикуются в Telegram-канале. Полных текстовых расшифровок нет, но мы работаем над этим.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ФОРМА + КОНТАКТЫ -->
+<section class="contact section" id="contact">
+  <div class="container contact__inner">
+    <div class="form-wrap">
+      <span class="section__tag">Написать</span>
+      <h2>Задайте вопрос<br>ведущей</h2>
+      <p>Лучшие вопросы разбираем прямо в эпизодах. Или напишите о записи на консультацию.</p>
+      <form class="form" id="leadForm" novalidate>
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="form__row">
+          <label>Ваше имя *</label>
+          <input type="text" name="name" placeholder="Как вас зовут?" required>
+        </div>
+        <div class="form__row">
+          <label>Email или Telegram</label>
+          <input type="text" name="contact" placeholder="@username или email@mail.ru">
+        </div>
+        <div class="form__row">
+          <label>Номер телефона</label>
+          <input type="tel" name="phone" placeholder="+7 (___) ___-__-__">
+        </div>
+        <div class="form__row">
+          <label>Ваш вопрос или тема *</label>
+          <textarea name="comment" rows="4" placeholder="Что хотите спросить? Или какую тему хотели бы услышать в подкасте?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Отправить вопрос</button>
+        <p class="form__note">Отвечаем в течение 48 часов в будни</p>
+      </form>
+    </div>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <div class="cc__icon">📩</div>
+        <span class="cc__label">Email</span>
+        <a href="mailto:hello@golova-podcast.ru" class="cc__val">hello@golova-podcast.ru</a>
+      </div>
+      <div class="contact-card">
+        <div class="cc__icon">💬</div>
+        <span class="cc__label">Telegram-канал</span>
+        <a href="#" class="cc__val">@golova_podcast</a>
+      </div>
+      <div class="contact-card">
+        <div class="cc__icon">🎙</div>
+        <span class="cc__label">Сотрудничество</span>
+        <a href="mailto:ads@golova-podcast.ru" class="cc__val">ads@golova-podcast.ru</a>
+      </div>
+      <div class="contact-card">
+        <div class="cc__icon">📅</div>
+        <span class="cc__label">Новые эпизоды</span>
+        <span class="cc__val">Каждый вторник, 09:00</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__left">
+      <a href="#" class="logo logo--footer">
+        <span class="logo__icon">🎙</span>
+        <span class="logo__name">Голова в порядке</span>
+      </a>
+      <p>Подкаст о психологии и осознанной жизни.<br>Ведущая — Дарья Крылова.</p>
+    </div>
+    <div class="footer__links">
+      <a href="#about">О подкасте</a>
+      <a href="#episodes">Эпизоды</a>
+      <a href="#host">Ведущая</a>
+      <a href="#contact">Написать</a>
+    </div>
+    <div class="footer__platforms">
+      <a href="#">Яндекс Музыка</a>
+      <a href="#">Spotify</a>
+      <a href="#">Apple Podcasts</a>
+      <a href="#">ВКонтакте</a>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <div class="container">
+      <span>© <span id="year"></span> «Голова в порядке». Все права защищены.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FAB -->
+<a href="https://t.me/golova_podcast" class="fab" title="Telegram-канал подкаста" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.04 13.858l-2.967-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.95l.312-.249z"/>
+  </svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
